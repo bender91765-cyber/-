@@ -1,0 +1,381 @@
+able;/ˈeɪ.bl/ - 有能力的；能胜任的
+about;/əˈbaʊt/ - 关于；大约
+above;/əˈbʌv/ - 在…之上；超过
+acceptable;/əkˈsep.tə.bl/ - 可接受的；符合标准的
+accelerated;/əkˈsel.ə.reɪ.t̬ɪd/ - 加速的（如加速折旧）
+account;/əˈkaʊnt/ - 账户；科目
+accounting;/əˈkaʊn.tɪŋ/ - 会计；会计学
+account tool;/əˈkaʊnt tuːl/ - 会计工具；账务处理软件
+accounts receivable;/əˈkaʊnts rɪˈsiː.və.bl/ - 应收账款
+accounts receivable aging;/əˈkaʊnts rɪˈsiː.və.bl ˈeɪ.dʒɪŋ/ - 应收账款账龄分析
+accurate;/ˈæk.jɚ.ət/ - 准确的；精确的
+accurately;/ˈæk.jɚ.ət.li/ - 准确地；精确地
+actual;/ˈæk.tʃu.əl/ - 实际的；真实的
+actual cost of labor payroll;/ˈæk.tʃu.əl kɔːst əv ˈleɪ.bɚ ˈpeɪ.roʊl/ - 实际人工工资成本
+administration;/ədˌmɪn.ɪˈstreɪ.ʃən/ - 行政管理；行政部门
+administrative;/ədˈmɪn.ɪ.strə.tɪv/ - 行政的；管理性的
+advantage;/ədˈvæn.tɪdʒ/ - 优势；利益
+agency;/ˈeɪ.dʒən.si/ - 机构；代理机构
+agency fee;/ˈeɪ.dʒən.si fiː/ - 代理费；机构手续费
+all;/ɔːl/ - 所有；全部
+all of the above;/ɔːl əv ði əˈbʌv/ - 上述所有
+allow;/əˈlaʊ/ - 允许；准许
+allowed;/əˈlaʊd/ - 被允许的；可扣除的
+although;/ɔːlˈðoʊ/ - 虽然；尽管
+although employers;/ɔːlˈðoʊ ɪmˈplɔɪ.ɚz/ - 虽然雇主（需付费税款）
+amount;/əˈmaʊnt/ - 金额；数量
+and;/ænd/ - 和；以及
+another;/əˈnʌð.ɚ/ - 另一个；其他
+another net;/əˈnʌð.ɚ net/ - 另一个净值（如净资产）
+any;/ˈen.i/ - 任何；任意
+appropriate;/əˈproʊ.pri.ət/ - 适当的；合适的
+approval;/əˈpruː.vəl/ - 批准；认可
+as;/æz/ - 作为；例如
+asset;/ˈæs.et/ - 资产
+assets;/ˈæs.ets/ - 资产（复数）
+assets purchased;/ˈæs.ets ˈpɝː.tʃəst/ - 购置的资产
+assets purchased operations;/ˈæs.ets ˈpɝː.tʃəst ˌɑː.pəˈreɪ.ʃənz/ - 运营中购置的资产
+available;/əˈveɪ.lə.bl/ - 可用的；可动用的
+avoid;/əˈvɔɪd/ - 避免
+avoided;/əˈvɔɪ.dɪd/ - 已避免
+balance;/ˈbæl.əns/ - 余额；结余
+balance sheet;/ˈbæl.əns ʃiːt/ - 资产负债表
+base;/beɪs/ - 基础；依据
+basic;/ˈbeɪ.sɪk/ - 基本的；基础的
+basic supplies;/ˈbeɪ.sɪk səˈplaɪz/ - 基本耗材
+be called;/biː kɔːld/ - 被称为
+be resold;/biː riːˈsoʊld/ - 可被转售
+best;/best/ - 最好的；最优的
+between;/bɪˈtwiːn/ - 在…之间
+between debits;/bɪˈtwiːn ˈdeb.ɪts/ - 借方之间（会计分录平衡）
+bidding;/ˈbɪd.ɪŋ/ - 投标；竞标
+board;/bɔːrd/ - 董事会；委员会
+board equalization;/bɔːrd ˌiː.kwə.ləˈzeɪ.ʃən/ - 州税务均衡委员会
+bonds;/bɑːndz/ - 债券
+bookkeeper;/ˈbʊkˌkiː.pɚ/ - 记账员；簿记员
+bookkeeping;/ˈbʊkˌkiː.pɪŋ/ - 簿记；记账
+bottom;/ˈbɑː.t̬əm/ - 底部；底线
+bottom line;/ˈbɑː.t̬əm laɪn/ - 底线；净利润
+budget;/ˈbʌdʒ.ɪt/ - 预算
+burden;/ˈbɝː.dn/ - 负担；附加工负担（含福利等）
+but;/bʌt/ - 但是
+but are intended;/bʌt ɑːr ɪnˈten.dɪd/ - 但旨在（用于…）
+by;/baɪ/ - 由；截至
+calculated;/ˈkæl.kjə.leɪ.t̬ɪd/ - 已计算的
+called;/kɔːld/ - 称为
+can;/kæn/ - 能；可以
+capital;/ˈkæp.ɪ.t̬əl/ - 资本
+capitalization;/ˌkæp.ɪ.t̬əl.əˈzeɪ.ʃən/ - 资本化（费用转为资产）
+cash;/kæʃ/ - 现金
+cash basis method;/kæʃ ˈbeɪ.sɪs ˈmeθ.əd/ - 现金制会计
+cash flow;/kæʃ floʊ/ - 现金流
+cash flow statement;/kæʃ floʊ ˈsteɪt.mənt/ - 现金流量表
+cash shortage;/kæʃ ˈʃɔːr.tɪdʒ/ - 现金短缺
+cash source;/kæʃ sɔːrs/ - 现金来源
+ceiling;/ˈsiː.lɪŋ/ - 上限；最高限额
+ceiling limit;/ˈsiː.lɪŋ ˈlɪm.ɪt/ - 最高限额
+ceiling limit mean;/ˈsiː.lɪŋ ˈlɪm.ɪt miːn/ - 上限的含义
+characteristics;/ˌker.ək.təˈrɪs.tɪks/ - 特征；特性
+charged;/tʃɑːrdʒd/ - 被记入；被收费
+claim;/kleɪm/ - 索赔；债权
+claim assets;/kleɪm ˈæs.ets/ - 索赔资产
+collect;/kəˈlekt/ - 收取；收集
+collected;/kəˈlek.tɪd/ - 已收取的
+collecting;/kəˈlek.tɪŋ/ - 正在收取
+collecting sales;/kəˈlek.tɪŋ seɪlz/ - 收取销售款
+collecting sales customer;/kəˈlek.tɪŋ seɪlz ˈkʌs.tə.mɚ/ - 向客户收取销售款
+company;/ˈkʌm.pə.ni/ - 公司
+company loan;/ˈkʌm.pə.ni loʊn/ - 公司贷款
+comparing;/kəmˈper.ɪŋ/ - 比较
+comprised;/kəmˈpraɪzd/ - 由…组成
+considered;/kənˈsɪd.ɚd/ - 被认为；经考虑的
+considered not;/kənˈsɪd.ɚd nɑːt/ - 不被视为
+construction;/kənˈstrʌk.ʃən/ - 建筑；施工
+construction company;/kənˈstrʌk.ʃən ˈkʌm.pə.ni/ - 建筑公司
+construction company general;/kənˈstrʌk.ʃən ˈkʌm.pə.ni ˈdʒen.ɚ.əl/ - 建筑公司一般（费用）
+contain;/kənˈteɪn/ - 包含
+contract;/ˈkɑːn.trækt/ - 合同
+contractor;/kənˈtræk.tɚ/ - 承包商
+correct;/kəˈrekt/ - 正确的
+correct regarding;/kəˈrekt rɪˈɡɑːr.dɪŋ/ - 关于…是正确的
+cost;/kɔːst/ - 成本
+cost plus;/kɔːst plʌs/ - 成本加成（合同）
+cost plus characteristics;/kɔːst plʌs ˌker.ək.təˈrɪs.tɪks/ - 成本加成合同的特征
+cost records;/kɔːst ˈrek.ɔːrdz/ - 成本记录
+costs;/kɔːsts/ - 成本（复数）
+creation;/kriˈeɪ.ʃən/ - 创建；产生
+current;/ˈkɝː.ənt/ - 当前的；流动的
+current assets;/ˈkɝː.ənt ˈæs.ets/ - 流动资产
+current debt;/ˈkɝː.ənt det/ - 流动负债（当前债务）
+current liabilities;/ˈkɝː.ənt ˌlaɪ.əˈbɪl.ə.tiz/ - 流动负债
+customer;/ˈkʌs.tə.mɚ/ - 客户
+customer accounts;/ˈkʌs.tə.mɚ əˈkaʊnts/ - 客户账户
+customers;/ˈkʌs.tə.mɚz/ - 客户（复数）
+debt;/det/ - 债务
+debt financing;/det fɪˈnæn.sɪŋ/ - 债务融资
+debts;/dets/ - 债务（复数）
+decide;/dɪˈsaɪd/ - 决定
+decide loan;/dɪˈsaɪd loʊn/ - 决定贷款
+decides;/dɪˈsaɪdz/ - 决定（第三人称）
+deduction;/dɪˈdʌk.ʃən/ - 扣除；减项
+deduction of taxes;/dɪˈdʌk.ʃən əv tæks/ - 税款扣除
+deduct;/dɪˈdʌkt/ - 扣除
+department;/dɪˈpɑːrt.mənt/ - 部门
+depreciate;/dɪˈpriː.ʃi.eɪt/ - 计提折旧
+depreciate methods;/dɪˈpriː.ʃi.eɪt ˈmeθ.ədz/ - 折旧方法
+depreciation;/dɪˌpriː.ʃiˈeɪ.ʃən/ - 折旧
+describes;/dɪˈskraɪbz/ - 描述
+determine;/dɪˈtɝː.mɪn/ - 确定；决定
+determining;/dɪˈtɝː.mɪ.nɪŋ/ - 确定中
+development;/dɪˈvel.əp.mənt/ - 发展
+difference;/ˈdɪf.ɚ.əns/ - 差异；差额
+difference between;/ˈdɪf.ɚ.əns bɪˈtwiːn/ - …之间的差异
+direct;/daɪˈrekt/ - 直接的
+direct cost;/daɪˈrekt kɔːst/ - 直接成本
+direct labor;/daɪˈrekt ˈleɪ.bɚ/ - 直接人工
+direct labor burden;/daɪˈrekt ˈleɪ.bɚ ˈbɝː.dn/ - 直接人工负担（含福利）
+disbursement;/dɪsˈbɝːs.mənt/ - 支付；支出
+disbursement contracts;/dɪsˈbɝːs.mənt ˈkɑːn.trækts/ - 支付合同
+discrepancy;/dɪˈskrep.ən.si/ - 差异；不一致
+discrepancy emerges;/dɪˈskrep.ən.si ɪˈmɝː.dʒɪz/ - 差异出现
+dividends;/ˈdɪv.ɪ.dendz/ - 股息；红利
+does employee;/dʌz ɪmˈplɔɪ.iː/ - 员工是否（需纳税）
+due;/duː/ - 到期的；应付的
+each;/iːtʃ/ - 每个；每位
+each customer;/iːtʃ ˈkʌs.tə.mɚ/ - 每位客户
+earnings;/ˈɝː.nɪŋz/ - 收益；利润
+earnings creation;/ˈɝː.nɪŋz kriˈeɪ.ʃən/ - 收益的产生
+easily;/ˈiː.zəl.i/ - 容易地
+easily give;/ˈiː.zəl.i ɡɪv/ - 轻易给予
+effectively;/ɪˈfek.tɪv.li/ - 有效地
+efficient;/ɪˈfɪʃ.ənt/ - 高效的
+efficient means;/ɪˈfɪʃ.ənt miːnz/ - 高效意味着
+employee;/ɪmˈplɔɪ.iː/ - 员工
+employee required;/ɪmˈplɔɪ.iː rɪˈkwaɪ.ɚd/ - 员工所需（缴纳的税）
+employees;/ɪmˈplɔɪ.iːz/ - 员工（复数）
+employer;/ɪmˈplɔɪ.ɚ/ - 雇主
+employers;/ɪmˈplɔɪ.ɚz/ - 雇主（复数）
+employment;/ɪmˈplɔɪ.mənt/ - 就业
+employment development department;/ɪmˈplɔɪ.mənt dɪˈvel.əp.mənt dɪˈpɑːrt.mənt/ - 就业发展部（EDD，加州）
+equity;/ˈek.wə.t̬i/ - 权益；股东权益
+establishing progress;/ɪˈstæb.lɪʃ.ɪŋ ˈprɑː.ɡres/ - 建立进度（billing）
+estimate;/ˈes.tə.meɪt/ - 估算；预算
+estimated;/ˈes.tə.meɪ.t̬ɪd/ - 估计的
+estimated labor;/ˈes.tə.meɪ.t̬ɪd ˈleɪ.bɚ/ - 预计人工
+estimator;/ˈes.tə.meɪ.t̬ɚ/ - 估算员
+example;/ɪɡˈzæm.pəl/ - 例子
+expenses;/ɪkˈspen.sɪz/ - 费用；开支
+extends;/ɪkˈstendz/ - 延长；扩展
+external;/ɪkˈstɝː.nəl/ - 外部的
+external financing;/ɪkˈstɝː.nəl fɪˈnæn.sɪŋ/ - 外部融资
+fall;/fɔːl/ - 属于；归入
+fall under;/fɔːl ˈʌn.dɚ/ - 归入…范畴
+FALSE;/fɔːls/ - 错误的
+false regarding;/fɔːls rɪˈɡɑːr.dɪŋ/ - 关于…是错误的
+federal;/ˈfed.ɚ.əl/ - 联邦的
+federal internal;/ˈfed.ɚ.əl ɪnˈtɝː.nəl/ - 联邦内部（税务局 IRS）
+fee;/fiː/ - 费用
+few;/fjuː/ - 很少
+file;/faɪl/ - 提交；归档
+file quarterly;/faɪl ˈkwɔːr.t̬ɚ.li/ - 按季度提交
+filing;/ˈfaɪ.lɪŋ/ - 提交；归档
+filing contain;/ˈfaɪ.lɪŋ kənˈteɪn/ - 申报表包含
+filings;/ˈfaɪ.lɪŋz/ - 申报文件
+financial;/faɪˈnæn.ʃəl/ - 财务的；金融的
+financial institution;/faɪˈnæn.ʃəl ˌɪn.stɪˈtuː.ʃən/ - 金融机构
+financial period;/faɪˈnæn.ʃəl ˈpɪr.i.əd/ - 会计期间
+financing;/fɪˈnæn.sɪŋ/ - 融资
+fixed;/fɪkst/ - 固定的
+fixed assets;/fɪkst ˈæs.ets/ - 固定资产
+fixed assets defined;/fɪkst ˈæs.ets dɪˈfaɪnd/ - 固定资产的定义
+fixed costs;/fɪkst kɔːsts/ - 固定成本
+for;/fɔːr/ - 为了；对于
+for a financial;/fɔːr ə faɪˈnæn.ʃəl/ - 为了金融机构
+for goods;/fɔːr ɡʊdz/ - 用于商品
+from;/frʌm/ - 从…
+function;/ˈfʌŋk.ʃən/ - 功能；作用
+funding;/ˈfʌn.dɪŋ/ - 资金；融资
+funds;/fʌndz/ - 资金
+funds generally;/fʌndz ˈdʒen.ɚ.əl.i/ - 资金通常
+futa;/ˈfjuː.tə/ - 联邦失业税（FUTA）
+general;/ˈdʒen.ɚ.əl/ - 一般的；总的
+general sales;/ˈdʒen.ɚ.əl seɪlz/ - 一般销售
+generally;/ˈdʒen.ɚ.əl.i/ - 通常；一般来说
+give;/ɡɪv/ - 给予
+give the company;/ɡɪv ðə ˈkʌm.pə.ni/ - 给予公司
+goods;/ɡʊdz/ - 商品
+greater;/ˈɡreɪ.t̬ɚ/ - 更大的
+greater small;/ˈɡreɪ.t̬ɚ smɔːl/ - 较大 vs 小型
+have;/hæv/ - 必须（have to）
+have to file;/hæv tuː faɪl/ - 必须提交
+how;/haʊ/ - 如何
+how far;/haʊ fɑːr/ - 多远（账龄）
+how often;/haʊ ˈɔː.fən/ - 多久一次
+how should;/haʊ ʃʊd/ - 应该如何
+important;/ɪmˈpɔːr.t̬ənt/ - 重要的
+important cost;/ɪmˈpɔːr.t̬ənt kɔːst/ - 重要成本
+imposed;/ɪmˈpoʊzd/ - 征收的；强加的
+in;/ɪn/ - 在…中
+in order;/ɪn ˈɔːr.dɚ/ - 为了
+in tax;/ɪn tæks/ - 在税务中
+income;/ˈɪn.kʌm/ - 收入
+income and expenses statement;/ˈɪn.kʌm ənd ɪkˈspen.sɪz ˈsteɪt.mənt/ - 收支表
+income statement;/ˈɪn.kʌm ˈsteɪt.mənt/ - 利润表（损益表）
+included;/ɪnˈkluː.dɪd/ - 包括在内的
+included accounts;/ɪnˈkluː.dɪd əˈkaʊnts/ - 包含的账户
+includes;/ɪnˈkluːdz/ - 包括
+institution;/ˌɪn.stɪˈtuː.ʃən/ - 机构
+institutional;/ˌɪn.stɪˈtuː.ʃən.əl/ - 机构性的
+intended;/ɪnˈten.dɪd/ - 预定的；旨在
+interest;/ˈɪn.trɪst/ - 利息
+interest ownership;/ˈɪn.trɪst ˈoʊ.nɚ.ʃɪp/ - 股权利息
+internal;/ɪnˈtɝː.nəl/ - 内部的
+into;/ˈɪn.tuː/ - 进入；分为
+inventories;/ˈɪn.vən.tɔːr.iz/ - 存货
+investigate;/ɪnˈves.tɪ.ɡeɪt/ - 调查
+investigate estimating;/ɪnˈves.tɪ.ɡeɪt ˈes.tə.meɪ.tɪŋ/ - 调查估算过程
+items;/ˈaɪ.təmz/ - 项目
+items listed;/ˈaɪ.təmz ˈlɪs.tɪd/ - 列出的项目
+items receivable received;/ˈaɪ.təmz rɪˈsiː.və.bl rɪˈsiːvd/ - 已收应收项目
+jurisdiction;/ˌdʒʊr.ɪsˈdɪk.ʃən/ - 管辖权
+jurisdiction over;/ˌdʒʊr.ɪsˈdɪk.ʃən ˈoʊ.vɚ/ - 对…的管辖权
+kept;/kept/ - 被保留
+known;/noʊn/ - 已知的
+labor;/ˈleɪ.bɚ/ - 人工；劳动力
+labor and materials;/ˈleɪ.bɚ ənd məˈtɪr.i.əlz/ - 人工和材料
+large;/lɑːrdʒ/ - 大额的
+large penalties;/lɑːrdʒ ˈpen.əl.tiz/ - 高额罚款
+liabilities;/ˌlaɪ.əˈbɪl.ə.t̬iz/ - 负债
+liability;/ˌlaɪ.əˈbɪl.ə.t̬i/ - 负债；责任
+limit;/ˈlɪm.ɪt/ - 限制；限额
+line;/laɪn/ - 行；底线
+liquidity ratio;/lɪˈkwɪd.ə.t̬i ˈreɪ.ʃi.oʊ/ - 流动性比率
+listed;/ˈlɪs.tɪd/ - 列出的
+loan;/loʊn/ - 贷款
+long;/lɔːŋ/ - 长期的
+long-term receivable;/lɔːŋ tɝːm rɪˈsiː.və.bl/ - 长期应收款
+loss;/lɔːs/ - 亏损
+low;/loʊ/ - 低的
+maintain;/meɪnˈteɪn/ - 维持
+maintain larger;/meɪnˈteɪn ˈlɑːr.dʒɚ/ - 维持较大（现金储备）
+material;/məˈtɪr.i.əl/ - 材料；重要的
+maximum;/ˈmæk.sə.məm/ - 最高的
+maximum tax;/ˈmæk.sə.məm tæks/ - 最高税额
+mean;/miːn/ - 意味着
+measure;/ˈmeʒ.ɚ/ - 衡量
+measure solvency;/ˈmeʒ.ɚ ˈsɑːl.vən.si/ - 衡量偿债能力
+method;/ˈmeθ.əd/ - 方法
+method recommended;/ˈmeθ.əd ˌrek.əˈmen.dɪd/ - 推荐的方法
+minus;/ˈmaɪ.nəs/ - 减去
+net;/net/ - 净的
+net income;/net ˈɪn.kʌm/ - 净收入
+net profit;/net ˈprɑː.fɪt/ - 净利润
+net profit or;/net ˈprɑː.fɪt ɔːr/ - 净利润或（亏损）
+net sales;/net seɪlz/ - 净销售额
+net worth;/net wɝːθ/ - 净资产
+net worth on;/net wɝːθ ɑːn/ - 资产负债表上的净值
+never;/ˈnev.ɚ/ - 从不
+not considered;/nɑːt kənˈsɪd.ɚd/ - 不被视为
+obsolescence;/ˌɑːb.səˈles.əns/ - 过时；陈旧
+of;/əv/ - 的
+office supplies;/ˈɔː.fɪs səˈplaɪz/ - 办公用品
+often;/ˈɔː.fən/ - 经常
+often employer;/ˈɔː.fən ɪmˈplɔɪ.ɚ/ - 雇主经常
+on;/ɑːn/ - 在…上
+on a corporate;/ɑːn ə ˈkɔːr.pɚ.ət/ - 在公司层面
+operations;/ˌɑː.pəˈreɪ.ʃənz/ - 运营；经营活动
+order;/ˈɔːr.dɚ/ - 订单
+overhead;/ˈoʊ.vɚ.hed/ - 间接费用；管理费用
+overhead costs;/ˈoʊ.vɚ.hed kɔːsts/ - 间接费用
+overhead important;/ˈoʊ.vɚ.hed ɪmˈpɔːr.t̬ənt/ - 间接费用很重要
+overhead percentage;/ˈoʊ.vɚ.hed pɚˈsen.tɪdʒ/ - 间接费用率
+past-due;/ˈpæst duː/ - 逾期的
+payroll;/ˈpeɪ.roʊl/ - 工资单
+payroll costs;/ˈpeɪ.roʊl kɔːsts/ - 工资成本
+percentage;/pɚˈsen.tɪdʒ/ - 百分比
+period;/ˈpɪr.i.əd/ - 期间；会计期
+plant;/plænt/ - 工厂；设备
+prepared whenever;/prɪˈperd wenˈev.ɚ/ - 每当需要时编制
+profit;/ˈprɑː.fɪt/ - 利润
+profit be;/ˈprɑː.fɪt biː/ - 利润是
+progress;/ˈprɑː.ɡres/ - 进度
+projected;/prəˈdʒek.tɪd/ - 预计的
+property;/ˈprɑː.pɚ.t̬i/ - 财产；不动产
+publication;/ˌpʌb.lɪˈkeɪ.ʃən/ - 发布；出版物
+purpose publication;/ˈpɝː.pəs ˌpʌb.lɪˈkeɪ.ʃən/ - 发布目的
+purpose records;/ˈpɝː.pəs ˈrek.ɔːrdz/ - 记录的目的
+purchases;/ˈpɝː.tʃə.sɪz/ - 采购
+purchases order form;/ˈpɝː.tʃə.sɪz ˈɔːr.dɚ fɔːrm/ - 采购订单
+quick;/kwɪk/ - 快速的
+quick ratio;/kwɪk ˈreɪ.ʃi.oʊ/ - 速动比率
+quick ratio calculated;/kwɪk ˈreɪ.ʃi.oʊ ˈkæl.kjə.leɪ.t̬ɪd/ - 速动比率的计算
+ratio;/ˈreɪ.ʃi.oʊ/ - 比率
+ratio net;/ˈreɪ.ʃi.oʊ net/ - 净比率
+ratio net sales;/ˈreɪ.ʃi.oʊ net seɪlz/ - 净销售比率
+receivable;/rɪˈsiː.və.bl/ - 应收的
+record;/rɪˈkɔːrd/ - 记录
+records;/rɪˈkɔːrdz/ - 记录（复数）
+recommended;/ˌrek.əˈmen.dɪd/ - 推荐的
+refers;/rɪˈfɝːz/ - 指；指的是
+remaining;/rɪˈmeɪ.nɪŋ/ - 剩余的
+remaining acceptable;/rɪˈmeɪ.nɪŋ əkˈsep.tə.bl/ - 剩余可接受
+rent;/rent/ - 租金
+represents;/ˌrep.rɪˈzent/ - 代表
+represents costs;/ˌrep.rɪˈzent kɔːsts/ - 代表成本
+resources;/rɪˈsɔːr.sɪz/ - 资源
+result;/rɪˈzʌlt/ - 结果
+result subtracting;/rɪˈzʌlt səbˈtræk.tɪŋ/ - 减法结果
+retaining records;/rɪˈteɪ.nɪŋ ˈrek.ɔːrdz/ - 保留记录
+retentions;/rɪˈten.ʃənz/ - 保留金（如工程款）
+revenues;/ˈrev.ən.uːz/ - 收入
+revenues minus;/ˈrev.ən.uːz ˈmaɪ.nəs/ - 收入减去
+review;/rɪˈvjuː/ - 审核
+run;/rʌn/ - 经营
+run a company;/rʌn ə ˈkʌm.pə.ni/ - 经营一家公司
+sales;/seɪlz/ - 销售
+sales receipts;/seɪlz rɪˈsiːts/ - 销售收据
+sales staff;/seɪlz stæf/ - 销售人员
+sales tax;/seɪlz tæks/ - 销售税
+should show;/ʃʊd ʃoʊ/ - 应显示
+significant;/sɪɡˈnɪf.ɪ.kənt/ - 重大的
+significant amount;/sɪɡˈnɪf.ɪ.kənt əˈmaʊnt/ - 重大金额
+small;/smɔːl/ - 小型的
+small contractor;/smɔːl kənˈtræk.tɚ/ - 小型承包商
+social security;/ˈsoʊ.ʃəl sɪˈkjʊr.ə.t̬i/ - 社会保障
+social security tax;/ˈsoʊ.ʃəl sɪˈkjʊr.ə.t̬i tæks/ - 社会保障税
+solvency;/ˈsɑːl.vən.si/ - 偿债能力
+sought approval;/sɔːt əˈpruː.vəl/ - 寻求批准
+source;/sɔːrs/ - 来源
+specified;/ˈspes.ɪ.faɪd/ - 指定的
+state;/steɪt/ - 州
+state board;/steɪt bɔːrd/ - 州委员会
+statement;/ˈsteɪt.mənt/ - 报表
+statement best;/ˈsteɪt.mənt best/ - 最佳报表
+status;/ˈstæt.əs/ - 状态
+subtracting;/səbˈtræk.tɪŋ/ - 减法
+tax;/tæks/ - 税
+term liability;/tɝːm ˌlaɪ.əˈbɪl.ə.t̬i/ - 长期负债
+the ceiling;/ðə ˈsiː.lɪŋ/ - 该上限
+to;/tuː/ - 到；至
+track;/træk/ - 跟踪
+track of products;/træk əv ˈprɑː.dʌkts/ - 产品追踪
+trim;/trɪm/ - 削减
+types;/taɪps/ - 类型
+types external;/taɪps ɪkˈstɝː.nəl/ - 外部融资类型
+unemployed;/ˌʌn.ɪmˈplɔɪd/ - 失业的
+unemployed paid;/ˌʌn.ɪmˈplɔɪd peɪd/ - 失业保险金
+use;/juːz/ - 使用
+use tax;/juːz tæks/ - 使用税
+whenever;/wenˈev.ɚ/ - 每当
+whenever profit;/wenˈev.ɚ ˈprɑː.fɪt/ - 每当有利润
+will allow;/wɪl əˈlaʊ/ - 将允许
+withheld;/wɪðˈheld/ - 已扣缴
+working capital;/ˈwɝː.kɪŋ ˈkæp.ɪ.t̬əl/ - 营运资本
+working capital is;/ˈwɝː.kɪŋ ˈkæp.ɪ.t̬əl ɪz/ - 营运资本是
+worth;/wɝːθ/ - 价值
+worth considered;/wɝːθ kənˈsɪd.ɚd/ - 价值被考虑
+write off;/raɪt ɔːf/ - 注销；冲销
+a long-term;/ə lɔːŋ tɝːm/ - 长期的
+ability current;/əˈbɪl.ə.t̬i ˈkɝː.ənt/ - 短期偿债能力
+what does;/wʌt dʌz/ - 什么意思
+when should;/wen ʃʊd/ - 什么时候应该
